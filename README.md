@@ -1,2 +1,14 @@
-# calcular
-Calculadoras Hub es una plataforma digital que ofrece diversas calculadoras online gratuitas para facilitar todo tipo de cálculos diarios. Rápida, práctica y confiable, perfecta para estudiantes, profesionales y uso personal. Herramientas simples y eficientes. Visita: https://calculadorashub.com/
+Este repositorio reúne una variedad de calculadoras online modernas creadas para realizar cálculos de forma rápida, sencilla y precisa.
+
+🔗 Descúbrelo aquí: https://calculadorashub.com/
+
+Calculadoras Hub es una plataforma que ofrece herramientas gratuitas en español para resolver cálculos cotidianos de manera eficiente.
+
+⚙️ Funcionalidades
+Amplia gama de calculadoras útiles
+Diseño intuitivo y fácil de usar
+Compatible con móviles y PC
+100% en idioma español
+🌎 Accede Ahora
+
+Utiliza todas las herramientas aquí 👉 https://calculadorashub.com/
